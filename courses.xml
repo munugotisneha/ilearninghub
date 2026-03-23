@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+
+<courses xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="courses.xsd">
+
+    <course>
+        <title>Web Development</title>
+        <instructor>John</instructor>
+        <price>1000</price>
+    </course>
+
+    <course>
+        <title>Python</title>
+        <instructor>Smith</instructor>
+        <price>1200</price>
+    </course>
+
+</courses>

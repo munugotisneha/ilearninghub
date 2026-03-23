@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+    <h2>LearnHub</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="course.html">Course</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<div class="form-container">
+
+    <!-- TOP IMAGE -->
+    <img src="register.jpg" class="top-image">
+
+    <!-- FORM BELOW -->
+    <div class="form-box">
+        <h2>Register</h2>
+
+        <form onsubmit="return validateForm()">
+            <input type="text" id="name" placeholder="Enter Name" required>
+            <input type="email" placeholder="Enter Email" required>
+            <input type="password" id="password" placeholder="Enter Password" required>
+            <input type="password" id="confirm" placeholder="Confirm Password" required>
+
+            <div class="btn-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

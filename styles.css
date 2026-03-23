@@ -1,0 +1,254 @@
+/* ========================= */
+/* GENERAL STYLING           */
+/* ========================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+/* ========================= */
+/* NAVBAR                     */
+/* ========================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* ========================= */
+/* HEADER                     */
+/* ========================= */
+header {
+    text-align: center;
+    padding: 50px;
+    background: lightblue;
+}
+
+/* ========================= */
+/* BUTTONS                    */
+/* ========================= */
+.btn {
+    background: blue;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+button {
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+/* ========================= */
+/* COURSES GRID               */
+/* ========================= */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.course {
+    border: 1px solid gray;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.course img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ========================= */
+/* FEATURES                   */
+/* ========================= */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.feature-box {
+    text-align: center;
+}
+
+.feature-box img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.small-img {
+    width: 200%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ========================= */
+/* REGISTER & LOGIN FORMS     */
+/* ========================= */
+.form-container {
+    width: 400px;
+    height: 650px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    overflow: hidden;
+}
+
+.top-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.form-box {
+    padding: 15px;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-group button {
+    width: 48%;
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-group button:hover {
+    background: darkblue;
+}
+
+/* ========================= */
+/* COURSE DETAILS PAGE        */
+/* ========================= */
+.details-box {
+    display: flex;
+    gap: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    background: white;
+}
+
+.details-image img {
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.details-content {
+    flex: 1;
+}
+
+.details-content h2 {
+    color: blue;
+}
+
+.details-content button {
+    margin-top: 10px;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* ========================= */
+/* CONTACT PAGE               */
+/* ========================= */
+.contact-container {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.contact-info {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.contact-form textarea {
+    height: 100px;
+}
+.details-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.details-btn:hover {
+    background: darkgreen;
+}
+.details-image img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.details-content {
+    flex: 1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
